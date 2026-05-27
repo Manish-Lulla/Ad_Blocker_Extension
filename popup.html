@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Content Unlocker Pro</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+    <div class="header">
+        <div class="header-top">
+            <div>
+                <h1>🔓 Content Unlocker Pro</h1>
+                <p class="subtitle" id="siteLabel">Loading...</p>
+            </div>
+        </div>
+
+        <!-- MASTER TOGGLE -->
+        <div class="master-toggle-row">
+            <div class="master-left">
+                <span id="masterStatus" class="master-status on">● ON</span>
+                <span class="master-label">for this site</span>
+            </div>
+            <label class="toggle master-toggle-btn">
+                <input type="checkbox" id="masterToggle" checked />
+                <span class="slider master-slider"></span>
+            </label>
+        </div>
+    </div>
+
+    <!-- FEATURES (hidden when master is OFF) -->
+    <div id="featurePanel">
+
+        <div class="features">
+
+            <div class="section-title">🛡️ Ad Blocking</div>
+
+            <div class="feature">
+                <div class="feature-info">
+                    <span class="icon">🚫</span>
+                    <div>
+                        <p class="name">Smart Ad Blocker</p>
+                        <p class="desc">Auto-detects and removes all ads</p>
+                    </div>
+                </div>
+                <label class="toggle">
+                    <input type="checkbox" id="adBlocker" />
+                    <span class="slider"></span>
+                </label>
+            </div>
+
+            <div class="feature">
+                <div class="feature-info">
+                    <span class="icon">▶️</span>
+                    <div>
+                        <p class="name">YouTube Ad Skip</p>
+                        <p class="desc">Auto-skips YouTube ads</p>
+                    </div>
+                </div>
+                <label class="toggle">
+                    <input type="checkbox" id="youtubeAdSkip" />
+                    <span class="slider"></span>
+                </label>
+            </div>
+
+            <div class="feature">
+                <div class="feature-info">
+                    <span class="icon">👻</span>
+                    <div>
+                        <p class="name">Anti-Detection</p>
+                        <p class="desc">Hides extension from all sites</p>
+                    </div>
+                </div>
+                <label class="toggle">
+                    <input type="checkbox" id="bypassAdblockDetection" />
+                    <span class="slider"></span>
+                </label>
+            </div>
+
+            <div class="feature">
+                <div class="feature-info">
+                    <span class="icon">🕵️</span>
+                    <div>
+                        <p class="name">Remove Trackers</p>
+                        <p class="desc">Blocks tracking scripts</p>
+                    </div>
+                </div>
+                <label class="toggle">
+                    <input type="checkbox" id="removeTrackers" />
+                    <span class="slider"></span>
+                </label>
+            </div>
+
+            <div class="section-title">🔓 Content</div>
+
+            <div class="feature">
+                <div class="feature-info">
+                    <span class="icon">🔓</span>
+                    <div>
+                        <p class="name">Unlock Content</p>
+                        <p class="desc">Bypasses paywalls and gates</p>
+                    </div>
+                </div>
+                <label class="toggle">
+                    <input type="checkbox" id="unlockContent" />
+                    <span class="slider"></span>
+                </label>
+            </div>
+
+            <div class="feature">
+                <div class="feature-info">
+                    <span class="icon">📜</span>
+                    <div>
+                        <p class="name">Fix Scrolling</p>
+                        <p class="desc">Re-enables page scrolling</p>
+                    </div>
+                </div>
+                <label class="toggle">
+                    <input type="checkbox" id="fixScrolling" />
+                    <span class="slider"></span>
+                </label>
+            </div>
+
+            <div class="feature">
+                <div class="feature-info">
+                    <span class="icon">👁️</span>
+                    <div>
+                        <p class="name">Remove Blur</p>
+                        <p class="desc">Removes all blur effects</p>
+                    </div>
+                </div>
+                <label class="toggle">
+                    <input type="checkbox" id="removeBlur" />
+                    <span class="slider"></span>
+                </label>
+            </div>
+
+            <div class="feature">
+                <div class="feature-info">
+                    <span class="icon">⏱️</span>
+                    <div>
+                        <p class="name">Remove Timers</p>
+                        <p class="desc">Skips countdown timers</p>
+                    </div>
+                </div>
+                <label class="toggle">
+                    <input type="checkbox" id="removeTimers" />
+                    <span class="slider"></span>
+                </label>
+            </div>
+
+            <div class="feature">
+                <div class="feature-info">
+                    <span class="icon">🎬</span>
+                    <div>
+                        <p class="name">Remove Video Walls</p>
+                        <p class="desc">Removes watch-to-unlock walls</p>
+                    </div>
+                </div>
+                <label class="toggle">
+                    <input type="checkbox" id="removeVideoWalls" />
+                    <span class="slider"></span>
+                </label>
+            </div>
+
+            <div class="section-title">🧹 Cleanup</div>
+
+            <div class="feature">
+                <div class="feature-info">
+                    <span class="icon">🍪</span>
+                    <div>
+                        <p class="name">Remove Cookie Banners</p>
+                        <p class="desc">Auto-dismisses cookie popups</p>
+                    </div>
+                </div>
+                <label class="toggle">
+                    <input type="checkbox" id="removeCookieBanners" />
+                    <span class="slider"></span>
+                </label>
+            </div>
+
+            <div class="feature">
+                <div class="feature-info">
+                    <span class="icon">❌</span>
+                    <div>
+                        <p class="name">Remove Popups</p>
+                        <p class="desc">Kills modals and overlays</p>
+                    </div>
+                </div>
+                <label class="toggle">
+                    <input type="checkbox" id="removePopups" />
+                    <span class="slider"></span>
+                </label>
+            </div>
+
+            <div class="feature">
+                <div class="feature-info">
+                    <span class="icon">📌</span>
+                    <div>
+                        <p class="name">Remove Fixed Elements</p>
+                        <p class="desc">Removes sticky headers/footers</p>
+                    </div>
+                </div>
+                <label class="toggle">
+                    <input type="checkbox" id="removeFixedElements" />
+                    <span class="slider"></span>
+                </label>
+            </div>
+
+            <div class="feature">
+                <div class="feature-info">
+                    <span class="icon">🔇</span>
+                    <div>
+                        <p class="name">Mute Autoplay</p>
+                        <p class="desc">Mutes autoplay videos</p>
+                    </div>
+                </div>
+                <label class="toggle">
+                    <input type="checkbox" id="muteAutoplay" />
+                    <span class="slider"></span>
+                </label>
+            </div>
+
+            <div class="section-title">🎨 Display</div>
+
+            <div class="feature">
+                <div class="feature-info">
+                    <span class="icon">🌙</span>
+                    <div>
+                        <p class="name">Dark Mode</p>
+                        <p class="desc">Applies dark mode to any site</p>
+                    </div>
+                </div>
+                <label class="toggle">
+                    <input type="checkbox" id="darkMode" />
+                    <span class="slider"></span>
+                </label>
+            </div>
+
+            <div class="feature">
+                <div class="feature-info">
+                    <span class="icon">🖱️</span>
+                    <div>
+                        <p class="name">Smooth Scroll</p>
+                        <p class="desc">Enables smooth scrolling</p>
+                    </div>
+                </div>
+                <label class="toggle">
+                    <input type="checkbox" id="smoothScroll" />
+                    <span class="slider"></span>
+                </label>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- DISABLED STATE UI -->
+    <div id="disabledPanel" class="disabled-panel" style="display:none;">
+        <div class="disabled-icon">⏸️</div>
+        <p class="disabled-text">Extension is <strong>OFF</strong> for this site</p>
+        <p class="disabled-sub">Toggle the switch above to re-enable</p>
+    </div>
+
+    <div class="footer">
+        <p>⚡ Changes apply instantly</p>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html>

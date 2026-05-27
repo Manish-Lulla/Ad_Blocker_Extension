@@ -1,0 +1,256 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    width: 360px;
+    background: #0d0d1a;
+    color: #fff;
+    max-height: 600px;
+}
+
+/* ── HEADER ── */
+.header {
+    background: linear-gradient(135deg, #1a1a2e, #0f3460);
+    padding: 12px 16px;
+    border-bottom: 1px solid #ffffff15;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+
+.header-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.header h1 {
+    font-size: 14px;
+    font-weight: 700;
+    color: #00f5a0;
+}
+
+.header .subtitle {
+    font-size: 10px;
+    color: #888;
+    margin-top: 2px;
+    max-width: 220px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+/* ── MASTER TOGGLE ROW ── */
+.master-toggle-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #ffffff08;
+    border-radius: 10px;
+    padding: 8px 12px;
+    border: 1px solid #ffffff12;
+}
+
+.master-left {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.master-status {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.master-status.on {
+    color: #00f5a0;
+}
+
+.master-status.off {
+    color: #ff4d4d;
+}
+
+.master-label {
+    font-size: 11px;
+    color: #888;
+}
+
+/* Master toggle is bigger */
+.master-toggle-btn {
+    width: 50px;
+    height: 28px;
+}
+
+.master-slider {
+    border-radius: 28px;
+    background: #ff4d4d !important;
+}
+
+.master-slider:before {
+    height: 20px !important;
+    width: 20px !important;
+}
+
+#masterToggle:checked + .master-slider {
+    background: #00f5a0 !important;
+}
+
+#masterToggle:checked + .master-slider:before {
+    transform: translateX(22px) !important;
+}
+
+/* ── SECTION TITLES ── */
+.section-title {
+    font-size: 10px;
+    font-weight: 700;
+    color: #00f5a0;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 10px 16px 4px;
+    background: #ffffff05;
+    border-top: 1px solid #ffffff10;
+}
+
+/* ── FEATURES LIST ── */
+.features {
+    max-height: 420px;
+    overflow-y: auto;
+}
+
+.features::-webkit-scrollbar {
+    width: 3px;
+}
+
+.features::-webkit-scrollbar-thumb {
+    background: #00f5a0;
+    border-radius: 4px;
+}
+
+.feature {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 9px 16px;
+    border-bottom: 1px solid #ffffff08;
+    transition: background 0.2s;
+}
+
+.feature:hover {
+    background: #ffffff08;
+}
+
+.feature-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.feature-info .icon {
+    font-size: 18px;
+    width: 26px;
+    text-align: center;
+}
+
+.feature-info .name {
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.feature-info .desc {
+    font-size: 10px;
+    color: #666;
+    margin-top: 1px;
+}
+
+/* ── TOGGLE SWITCH ── */
+.toggle {
+    position: relative;
+    display: inline-block;
+    width: 40px;
+    height: 22px;
+    flex-shrink: 0;
+}
+
+.toggle input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    inset: 0;
+    background: #2a2a3a;
+    border-radius: 22px;
+    transition: 0.3s;
+}
+
+.slider:before {
+    content: "";
+    position: absolute;
+    height: 16px;
+    width: 16px;
+    left: 3px;
+    bottom: 3px;
+    background: white;
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+input:checked + .slider {
+    background: #00f5a0;
+}
+
+input:checked + .slider:before {
+    transform: translateX(18px);
+    background: #0d0d1a;
+}
+
+/* ── DISABLED PANEL ── */
+.disabled-panel {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+    gap: 10px;
+}
+
+.disabled-icon {
+    font-size: 48px;
+}
+
+.disabled-text {
+    font-size: 14px;
+    color: #aaa;
+    text-align: center;
+}
+
+.disabled-text strong {
+    color: #ff4d4d;
+}
+
+.disabled-sub {
+    font-size: 11px;
+    color: #555;
+    text-align: center;
+}
+
+/* ── FOOTER ── */
+.footer {
+    padding: 8px;
+    text-align: center;
+    font-size: 10px;
+    color: #444;
+    border-top: 1px solid #ffffff10;
+    position: sticky;
+    bottom: 0;
+    background: #0d0d1a;
+}
